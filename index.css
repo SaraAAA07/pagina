@@ -1,0 +1,143 @@
+body {
+    font-family: Arial, sans-serif; /* Fonte mais agradável */
+    background-color: #f4f7f6; /* Cor de fundo suave (cinza claro) */
+    margin: 0;
+    padding: 0;
+}
+ul{
+    display: flex;
+    justify-content: space-between;
+    list-style-type: none;
+    align-items: center;
+    padding: 16px;
+}
+
+a{
+    color: rgb(123, 62, 1);
+    text-decoration: none;
+}
+
+img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 5px solid blue;
+}
+ .center{
+    text-align: center;
+ }
+
+ .container {
+    max-width: 900px; /* Limita a largura do seu conteúdo */
+    margin: 0 auto; /* Centraliza o container na tela */
+    padding: 20px;
+}
+
+ nav a:hover{
+    color: blue;
+ }
+
+ h1{
+    text-align: center;
+ }
+
+
+.info-card {
+    /* Dimensões e Espaçamento */
+    padding: 25px; /* Espaço interno dentro da caixa */
+    margin: 20px 0; /* Espaço acima e abaixo de cada caixa */
+    
+    /* Aparência da Caixa */
+    background-color: #ffffff; /* Cor de fundo branca */
+    border-radius: 10px; /* Bordas levemente arredondadas */
+    
+    /* Efeito de Sombra (Deixa a caixa com profundidade) */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra suave (X, Y, Desfoque, Cor) */
+    
+    /* Garante que o texto fique legível */
+    color: #333; 
+}
+
+/* -------------------------------------- */
+/* 3. ESTILIZAÇÃO DO CONTEÚDO             */
+/* -------------------------------------- */
+
+.info-card h3 {
+    color: #007bff; /* Cor para os títulos (azul, por exemplo) */
+    border-bottom: 2px solid #007bff; /* Linha sutil abaixo do título */
+    padding-bottom: 10px;
+    margin-top: 0; /* Remove margem superior desnecessária */
+}
+
+.info-card p {
+    line-height: 1.6; /* Aumenta o espaçamento entre linhas para melhor leitura */
+    font-size: 16px;
+}
+
+/* Estilo para a lista de asteriscos na seção "Aspecto Psicológico" */
+.info-card ul {
+    list-style-type: none; /* Remove as bolinhas/pontos padrão */
+    padding-left: 0;
+}
+
+.info-card ul li:before {
+    content: "•"; /* Adiciona um marcador personalizado (ponto, por exemplo) */
+    color: #007bff; /* Cor do marcador */
+    display: inline-block; 
+    width: 1em;
+    margin-left: -1em;
+}
+
+/* -------------------------------------- */
+/* 4. ESTILIZAÇÃO DO CABEÇALHO E NAVEGAÇÃO*/
+/* -------------------------------------- */
+
+header {
+    background-color: #e9ecef; /* Fundo do cabeçalho */
+    padding: 30px 0;
+    text-align: center;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+header h1 {
+    color: #343a40;
+    margin: 10px 0 5px 0;
+}
+
+header h2 {
+    color: #6c757d;
+    font-size: 1.1em;
+    font-weight: normal;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+    background-color: #343a40; /* Cor escura para a barra de navegação */
+    border-radius: 8px;
+    overflow: hidden; /* Garante que o border-radius funcione */
+}
+
+nav ul li {
+    display: inline-block;
+}
+
+nav ul li a {
+    display: block;
+    padding: 15px 25px;
+    text-decoration: none;
+    color: white; /* Cor do texto do link */
+    transition: background-color 0.3s; /* Transição suave de cor */
+}
+
+nav ul li a:hover {
+    background-color: #007bff; /* Cor ao passar o mouse */
+}
+
+
+
+
