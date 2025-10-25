@@ -1,0 +1,192 @@
+/* ================================================= */
+/* 0. RESET BÁSICO E ESTILOS GERAIS */
+/* ================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif; 
+    background-color: #f4f7f6; 
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 900px; 
+    margin: 0 auto; 
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+}
+
+a {
+    text-decoration: none; 
+}
+
+
+/* ================================================= */
+/* 1. ESTILIZAÇÃO DO CABEÇALHO E LOGO */
+/* ================================================= */
+
+header {
+    background-color: #e9ecef; 
+    padding: 30px 0;
+    text-align: center;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+header h1 {
+    color: #343a40;
+    margin: 10px 0 5px 0;
+    font-size: 2.2em;
+}
+
+header h2 {
+    color: #6c757d;
+    font-size: 1.1em;
+    font-weight: normal;
+}
+
+.center {
+    text-align: center;
+}
+
+/* NOVO/CORRIGIDO: Estilo SOMENTE para o LOGO (a imagem com a classe 'logo') */
+.logo {
+    max-width: 90%; 
+    max-height: 200px; /* Definida uma altura máxima menor */
+    height: auto; 
+    border-radius: 10px;
+    border: 3px solid #164f8d; 
+    object-fit: contain;
+    margin-bottom: 10px;
+    display: block; 
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* ================================================= */
+/* 2. ESTILIZAÇÃO DA NAVEGAÇÃO (NAV) */
+/* ================================================= */
+
+nav {
+    margin-bottom: 20px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0; 
+    margin: 0;
+    
+    /* MODIFICADO: Uso de flexbox para centralizar as abas na nav */
+    display: flex;
+    justify-content: center; /* Centraliza horizontalmente o grupo de abas */
+    
+    background-color: #343a40; 
+    border-radius: 8px;
+    overflow: hidden; 
+}
+
+nav ul li {
+    /* Removido o display: inline-block pois o flexbox já faz isso */
+    /* Adicionado um pouco de padding lateral para os itens ficarem mais espaçados */
+    padding: 0 5px; 
+}
+
+nav ul li a {
+    display: block;
+    padding: 15px 20px; /* Reduzido o padding horizontal para centralizar melhor */
+    text-decoration: none;
+    color: white; 
+    transition: background-color 0.3s; 
+}
+
+nav ul li a:hover {
+    background-color: #007bff; 
+}
+
+/* ================================================= */
+/* 3. ESTILIZAÇÃO DO BANNER RETANGULAR (.banner-image) */
+/* ================================================= */
+
+.banner-image {
+    margin: 20px 0; 
+    border-radius: 10px; 
+    overflow: hidden; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* CORRIGIDO: Estilo da imagem DENTRO do banner para garantir que ela seja RETANGULAR */
+.banner-image .banner-img {
+    width: 100%; 
+    height: 10%; 
+    display: block;
+    border-radius: 10px; /* Borda arredondada suave (não 50%) */
+    border: none; /* Remove a borda azul do logo */
+}
+
+/* ================================================= */
+/* 4. ESTILIZAÇÃO DAS CAIXAS (.info-card) */
+/* ================================================= */
+
+.info-card {
+    padding: 25px; 
+    margin: 20px 0; 
+    background-color: #ffffff; 
+    border-radius: 10px; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+    color: #333; 
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.info-card:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* -------------------------------------- */
+/* 5. ESTILIZAÇÃO DO CONTEÚDO DENTRO DA CAIXA */
+/* -------------------------------------- */
+
+.info-card h3 {
+    color: #007bff; 
+    border-bottom: 2px solid #007bff; 
+    padding-bottom: 10px;
+    margin-top: 0; 
+    margin-bottom: 15px;
+}
+
+.info-card p {
+    line-height: 1.6; 
+    font-size: 16px;
+}
+
+.info-card ul {
+    list-style-type: none; 
+    padding-left: 0;
+    margin-top: 10px;
+}
+
+.info-card ul li {
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
+
+/* Marcador personalizado para a lista */
+.info-card ul li:before {
+    content: "🤳"; 
+    color: #28a745; 
+    font-weight: bold;
+    display: inline-block; 
+    width: 1.2em; 
+    margin-left: -1.2em;
+}
